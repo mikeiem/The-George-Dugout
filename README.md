@@ -13,6 +13,7 @@
 - **Wrigley:** the wind right now and what it does to a fly ball
 - **Spring and farm:** a trip finder for Arizona, and the prospects
 - **Play:** a daily mystery Cub, trivia for forecasters and a favorite Cub bracket
+- **Lockout:** what a late start does to the Cubs' playoff chances, how past shutdowns went, and a simulated game for every one MLB cancels
 - **My Dugout:** games you've been to and the Cubs' record when you're there
 
 It changes its layout for a computer, a phone, a half-folded phone and a folding phone's cover screen.
